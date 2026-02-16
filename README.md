@@ -3,15 +3,25 @@
 # Oracle Pluggable Database Assignment II
 
 *Student:* Keza INGABIRE Larissa 
+
 *Student ID:* 29571
 
 ## Overview
-This assignment demonstrates the creation, management, and deletion of Oracle Pluggable Databases (PDB) in a Container Database (CDB) architecture.
-
+This assignment demonstrates practical understanding of:
+ Oracle Multitenant Architecture
+ Creation and deletion of PDBs
+ User management inside PDB
+ Oracle Enterprise Manager usage
+ 
 ## Oracle Environment
-- *Oracle Version:* Oracle 23ai
-- *Operating System:* Windows 11 Pro
 
+Oracle Database 21c Express Edition
+
+SQL Plus
+
+Oracle Enterprise Manager Database Express
+
+  
 ## Task 1: Create Permanent PDB
 *PDB Name:* la_pdb_29571
 *Username:* larissa_plsqlauca_29571
